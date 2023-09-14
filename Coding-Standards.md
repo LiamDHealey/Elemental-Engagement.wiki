@@ -109,9 +109,6 @@ See the SaveManager.cs file for a good example.
 | public Vars             |
 | private Vars            |
 | `3 Line Breaks`         |
-| public Inner Classes    |
-| private Inner Classes   |
-| `3 Line Breaks`         |
 | Constructors            |
 | public Functions        |
 | private Functions       |
@@ -122,6 +119,9 @@ See the SaveManager.cs file for a good example.
 | `3 Line Breaks`         |
 | functionally #region 3  |
 | ect...                  |
+| `3 Line Breaks`         |
+| public Inner Classes    |
+| private Inner Classes   |
 
 
 
