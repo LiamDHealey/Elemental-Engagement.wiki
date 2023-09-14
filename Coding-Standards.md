@@ -2,19 +2,19 @@
 This will contain commenting rules, style guides, naming conventions, and best practices/tips. The goal of this guide is to make it so that we can easily use and read each other's code as easily as possible.
 
 ## Table of Contents
-- [Commenting](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#commenting)
-  - [Classes, Structs, Delegates, & Enumes](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#classes-structs-delegates--enums)
-  - [Functions](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#functions)
-  - [Fields, Properties, & Local Variables](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#fields-properties--local-variables)
-  - [In Your Code](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#in-your-code)
-- [Style Guide](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#style-guide)
-  - [Fields, Properties, & Local Variables](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#fields-properties--local-variables-1)
-  - [Class Layout](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#class-layout)
-  - [Lambdas](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#lambdas)
-  - [Misc.](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#misc)
-- [Best Practices & Tips](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#best-practices--tips)
-  - [Useful C# Functions](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#useful-c-functions)
-  - [Other Resources](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#other-resources)
+- [Commenting](https://github.com/LiamDHealey/Elemental-Engagement/wiki/Coding-Standards#commenting)
+  - [Classes, Structs, Delegates, & Enumes](https://github.com/LiamDHealey/Elemental-Engagement/wiki/Coding-Standards#classes-structs-delegates--enums)
+  - [Functions](https://github.com/LiamDHealey/Elemental-Engagement/wiki/Coding-Standards#functions)
+  - [Fields, Properties, & Local Variables](https://github.com/LiamDHealey/Elemental-Engagement/wiki/Coding-Standards#fields-properties--local-variables)
+  - [In Your Code](https://github.com/LiamDHealey/Elemental-Engagement/wiki/Coding-Standards#in-your-code)
+- [Style Guide](https://github.com/LiamDHealey/Elemental-Engagement/wiki/Coding-Standards#style-guide)
+  - [Fields, Properties, & Local Variables](https://github.com/LiamDHealey/Elemental-Engagement/wiki/Coding-Standards#fields-properties--local-variables-1)
+  - [Class Layout](https://github.com/LiamDHealey/Elemental-Engagement/wiki/Coding-Standards#class-layout)
+  - [Lambdas](https://github.com/LiamDHealey/Elemental-Engagement/wiki/Coding-Standards#lambdas)
+  - [Misc.](https://github.com/LiamDHealey/Elemental-Engagement/wiki/Coding-Standards#misc)
+- [Best Practices & Tips](https://github.com/LiamDHealey/Elemental-Engagement/wiki/Coding-Standards#best-practices--tips)
+  - [Useful C# Functions](https://github.com/LiamDHealey/Elemental-Engagement/wiki/Coding-Standards#useful-c-functions)
+  - [Other Resources](https://github.com/LiamDHealey/Elemental-Engagement/wiki/Coding-Standards#other-resources)
 
 
 
