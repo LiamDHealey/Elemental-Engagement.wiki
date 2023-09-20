@@ -56,12 +56,12 @@ In general, you do not need to comment the actual functional part of your code; 
 * Comments explaining your logic should be added when you have a particularly long line of code, or are using a complex math function. 
 
 ![image](https://github.com/LiamDHealey/Elemental-Engagement/assets/56327428/a00cd8e7-a931-45e2-9ceb-eb5fb40b4ecf)
-* Comments explaining what a lambda does and its parameters should be added if the lambda is too complex to be inlined. (See [Lambdas](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#lambdas))
+* Comments explaining what a lambda does and its parameters should be added if the lambda is too complex to be inlined. (See [Lambdas](https://github.com/LiamDHealey/Elemental-Engagement/wiki/Coding-Standards#lambdas))
 
-![image](https://github.com/Orhu/Summer2023Project/assets/56327428/f99e922a-c0d2-4d05-b133-7776de1fcebe)
+![image](https://github.com/LiamDHealey/Elemental-Engagement/assets/56327428/bf870f8f-6bf1-4013-8b7f-9d7e31cd2749)
 * Comments delineating blocks of related code within a single function. For example:
 
-![image](https://github.com/LiamDHealey/Elemental-Engagement/assets/56327428/3e37ee09-f095-45c4-bf82-670993da7e75)
+![image](https://github.com/LiamDHealey/Elemental-Engagement/assets/56327428/179f2704-1d27-4e5b-b5b2-87eb6ebb9c01)
 
 
 
@@ -80,7 +80,7 @@ If a property uses an auto-generated backing field it should be declared in a si
 
 Otherwise the set and get functions should each be on their own lines with set coming first. Set and get functions should only be inlined if their value can be obtained through a simple function call or variable reading. When inlined set/get should use the `=>` syntax.
 
-![image](https://github.com/Orhu/Summer2023Project/assets/56327428/33c2c67d-89dc-4dc7-b3de-42f8130deb31)
+![image](https://github.com/LiamDHealey/Elemental-Engagement/assets/56327428/181de39d-8dea-48d5-8ccd-f1135ab557ab)
 
 If a property has a custom backing field it should be declared on the line directly above the property.
 
