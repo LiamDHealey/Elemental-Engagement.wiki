@@ -27,27 +27,27 @@ Comments should be added to every class, struct, enum, function, fields, and pro
 ## Classes, Structs, Delegates, & Enums
 Comments for these should be formatted using the auto-generated `///` and should describe what the class(or whatever it is) is used for. ex:
 
-![image](https://github.com/Orhu/Summer2023Project/assets/56327428/9b07ba8c-2db6-4f54-9fa5-14ee384349c9)
+![image](https://github.com/LiamDHealey/Elemental-Engagement/assets/56327428/f5097f5c-6f21-4223-b8a6-ee8e454cc261)
 
 
 Comments for these should always be added unless only used for a single private serialized variable to make the inspector view more user-friendly like this PlayTime enum:
 
-![image](https://github.com/Orhu/Summer2023Project/assets/56327428/df5a3f6d-026c-4b83-9536-f24a3f4379eb)
+![image](https://github.com/LiamDHealey/Elemental-Engagement/assets/56327428/1effc599-d47a-477d-916f-f9927b0f4c0e)
 
 
 ## Functions
 Functions should always be commented using the auto-generated `///` comments. The summary should describe what the function does, but save explanations of parameters for the parameter section of the comment, or when and how the function is used. The parameter descriptions should describe how the parameter values affect what the function does, and any restrictions on the parameter values. Make sure to add spaces after the period on parameter descriptions and similar.
 
-![image](https://github.com/Orhu/Summer2023Project/assets/56327428/8079009c-ab37-4cc7-a69c-be79bbbedb03)
+![image](https://github.com/LiamDHealey/Elemental-Engagement/assets/56327428/0fdfdc36-1e58-4595-8034-0927179b196d)
 
 ## Fields, Properties, & Local Variables
 Fields and properties should be commented using a single-line comment, and should describe the data stored. If it is serialized a tooltip attribute should be used instead of a comment. When possible any value restrictions should be specified using attributes instead of being described in comments.
 
-![image](https://github.com/Orhu/Summer2023Project/assets/56327428/e90c8867-fe0e-44c8-977c-e82d9ada68e0)
+![image](https://github.com/LiamDHealey/Elemental-Engagement/assets/56327428/da651614-002a-4e6f-a3ff-daaac9dbbda6)
 
 If a property has a backing field, the comment should be on the backing field only.
 
-![image](https://github.com/Orhu/Summer2023Project/assets/56327428/b1be37f4-d6e6-4d48-8f81-431d122cafd5)
+![image](https://github.com/LiamDHealey/Elemental-Engagement/assets/56327428/8d4b898f-ab49-4bdb-a8eb-0643083e4ff2)
 
 
 
@@ -55,13 +55,13 @@ If a property has a backing field, the comment should be on the backing field on
 In general, you do not need to comment the actual functional part of your code; however, there are a few scenarios where commenting can be helpful. 
 * Comments explaining your logic should be added when you have a particularly long line of code, or are using a complex math function. 
 
-![image](https://github.com/Orhu/Summer2023Project/assets/56327428/cc401d0a-9e38-487c-9005-47d3e26b69de)
+![image](https://github.com/LiamDHealey/Elemental-Engagement/assets/56327428/a00cd8e7-a931-45e2-9ceb-eb5fb40b4ecf)
 * Comments explaining what a lambda does and its parameters should be added if the lambda is too complex to be inlined. (See [Lambdas](https://github.com/Orhu/Summer2023Project/wiki/Coding-Standards#lambdas))
 
 ![image](https://github.com/Orhu/Summer2023Project/assets/56327428/f99e922a-c0d2-4d05-b133-7776de1fcebe)
 * Comments delineating blocks of related code within a single function. For example:
 
-![image](https://github.com/Orhu/Summer2023Project/assets/56327428/3e37ee09-f095-45c4-bf82-670993da7e75)
+![image](https://github.com/LiamDHealey/Elemental-Engagement/assets/56327428/3e37ee09-f095-45c4-bf82-670993da7e75)
 
 
 
@@ -72,11 +72,11 @@ This guide is a set of general rules that are far from exhaustive or perfect, if
 ## Fields, Properties, & Local Variables
 Variable attributes should all be put on the line above the variable with `[Tooltip("...")]` being listed first if present, and with the exception of `[SerializeField]`, `[NonSerialized]`, and `[HideInInspector]` which are put on the same line as the variable before the access specifier.
 
-![image](https://github.com/Orhu/Summer2023Project/assets/56327428/d2e5daea-fa53-4e79-8281-ef5f053254d8)
+![image](https://github.com/LiamDHealey/Elemental-Engagement/assets/56327428/2e7a9b05-3544-4100-acb4-49e3a82b2b77)
 
 If a property uses an auto-generated backing field it should be declared in a single line.
 
-![image](https://github.com/Orhu/Summer2023Project/assets/56327428/a952f70a-249f-48c0-9b16-6d918085d0ea)
+![image](https://github.com/LiamDHealey/Elemental-Engagement/assets/56327428/89df39c2-550d-4ba0-8d51-169bcaeb054f)
 
 Otherwise the set and get functions should each be on their own lines with set coming first. Set and get functions should only be inlined if their value can be obtained through a simple function call or variable reading. When inlined set/get should use the `=>` syntax.
 
@@ -84,7 +84,7 @@ Otherwise the set and get functions should each be on their own lines with set c
 
 If a property has a custom backing field it should be declared on the line directly above the property.
 
-![image](https://github.com/Orhu/Summer2023Project/assets/56327428/b1be37f4-d6e6-4d48-8f81-431d122cafd5)
+![image](https://github.com/LiamDHealey/Elemental-Engagement/assets/56327428/d5cfea36-c852-44e7-9930-67c040d3b1d1)
 
 
 
@@ -129,8 +129,7 @@ See the SaveManager.cs file for a good example.
 ## Lambdas
 Lambas in C# have no extra performance costs over normal functions and thus should be used over functions if the code is only called once like in a delegate binding or Linq functions. Lambda parameters should always be explicitly typed even if the parameter is never used. Lambdas should be inlined only if they are a simple function call, variable access, or single binary operator. The {} should never be excluded when inlined.
 
-![image](https://github.com/Orhu/Summer2023Project/assets/56327428/118418b9-ccbb-40d4-ad70-ae721a127e3f)
-![image](https://github.com/Orhu/Summer2023Project/assets/56327428/0867a44c-38f2-40c0-894e-0c4c3a56793d)
+![image](https://github.com/LiamDHealey/Elemental-Engagement/assets/56327428/7a79c998-9bac-43ea-be56-17dcc2c0b8bb)
 
 
 
@@ -183,7 +182,7 @@ if (varToTest is Type localVar)
 ```
 Ex:
 
-![image](https://github.com/Orhu/Summer2023Project/assets/56327428/5eec6edb-b24d-4cbb-a0f0-16a457bc61eb)
+![image](https://github.com/LiamDHealey/Elemental-Engagement/assets/56327428/5a84ca3c-2a66-4761-8418-b53d6e59ae7c)
 
 Note: There are other syntaxes like `if (varToTest is { } localVar)` and `if (varToTest is var localVar)`, but I would avoid using them as they make this already somewhat hard-to-read pattern even harder to read.
 
